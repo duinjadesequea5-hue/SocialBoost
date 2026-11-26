@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SocialBoost | Gestión de Marketing Digital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+
+        <!-- MENÚ LATERAL -->
+        <aside class="sidebar">
+            <div class="brand">
+                <span class="brand-icon">✦</span>
+                <h2>SocialBoost</h2>
+            </div>
+
+            <p class="menu-title">MENÚ PRINCIPAL</p>
+
+            <nav>
+                <button class="nav-link active" data-section="dashboard">▦ Dashboard</button>
+                <button class="nav-link" data-section="redes">◎ Redes Sociales</button>
+                <button class="nav-link" data-section="calendario">▦ Calendario de Contenido</button>
+                <button class="nav-link" data-section="campanas">◈ Campañas</button>
+                <button class="nav-link" data-section="estadisticas">▥ Estadísticas</button>
+                <button class="nav-link" data-section="clientes">♙ Clientes</button>
+            </nav>
+
+            <div class="sidebar-footer">
+                <strong>SocialBoost Pro</strong>
+                <p>Gestiona tus marcas y mejora tus estrategias digitales.</p>
+            </div>
+        </aside>
+
+        <!-- CONTENIDO PRINCIPAL -->
+        <main class="main-content">
+
+            <header class="topbar">
+                <input type="search" id="busqueda" placeholder="Buscar campañas, clientes...">
+                <div class="user-profile">
+                    <span>LM</span>
+                    <div>
+                        <strong>Laura Martínez</strong>
+                        <small>Community Manager</small>
+                    </div>
+                </div>
+            </header>
+
+            <!-- DASHBOARD -->
+            <section id="dashboard" class="page-section active">
+                <div class="hero">
+                    <div>
+                        <small>BIENVENIDA A SOCIALBOOST</small>
+                        <h1>Gestiona tu marketing digital en un solo lugar</h1>
+                        <p>Planifica contenido, administra campañas y analiza los resultados de tus marcas.</p>
+                        <button class="primary-button" data-go="campanas">Crear campaña</button>
+                    </div>
+                    <div class="hero-icon">📈</div>
+                </div>
+
+                <h2>Resumen general</h2>
+
+                <div class="stats-grid">
+                    <article class="stat-card">
+                        <span>Publicaciones programadas</span>
+                        <strong id="totalPublicaciones">0</strong>
+                        <small>Contenido registrado</small>
+                    </article>
+                    <article class="stat-card">
+                        <span>Campañas activas</span>
+                        <strong id="totalCampanas">0</strong>
+                        <small>Campañas en ejecución</small>
+                    </article>
+                    <article class="stat-card">
+                        <span>Clientes registrados</span>
+                        <strong id="totalClientes">0</strong>
+                        <small>Marcas administradas</small>
+                    </article>
+                    <article class="stat-card">
+                        <span>Presupuesto total</span>
+                        <strong id="presupuestoTotal">$0</strong>
+                        <small>Presupuesto de campañas</small>
+                    </article>
+                </div>
+
+                <div class="content-card">
+                    <h2>Actividad reciente</h2>
+                    <div id="actividadReciente">
+                        <p>No hay actividad registrada.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- REDES SOCIALES -->
+            <section id="redes" class="page-section">
+                <div class="section-heading">
+                    <div>
+                        <small>PLATAFORMAS DIGITALES</small>
+                        <h1>Redes Sociales</h1>
+                        <p>Administra la presencia digital de tus marcas.</p>
+                    </div>
+                </div>
+
+                <div class="stats-grid">
+                    <article class="stat-card">
+                        <span>Instagram</span>
+                        <strong>48.2K</strong>
+                        <small>Seguidores de demostración</small>
+                    </article>
+                    <article class="stat-card">
+                        <span>TikTok</span>
+                        <strong>71.5K</strong>
+                        <small>Seguidores de demostración</small>
+                    </article>
+                    <article class="stat-card">
+                        <span>Facebook</span>
+                        <strong>26.9K</strong>
+                        <small>Seguidores de demostración</small>
+                    </article>
+                </div>
+
+                <div class="content-card">
+                    <h2>Plataformas disponibles</h2>
+                    <div class="platform-grid">
+                        <div class="platform-card">📸 Instagram <span>Disponible</span></div>
+                        <div class="platform-card">🎵 TikTok <span>Disponible</span></div>
+                        <div class="platform-card">🔵 Facebook <span>Disponible</span></div>
+                    </div>
+                    <p class="note">Las estadísticas mostradas son datos de ejemplo y no provienen de cuentas conectadas.</p>
+                </div>
+            </section>
+
+            <!-- CALENDARIO -->
+            <section id="calendario" class="page-section">
+                <div class="section-heading">
+                    <div>
+                        <small>PLANIFICACIÓN</small>
+                        <h1>Calendario de Contenido</h1>
+                        <p>Organiza las publicaciones de tus marcas.</p>
+                    </div>
+                </div>
+
+                <div class="content-card">
+                    <h2>Registrar publicación</h2>
+                    <form id="formPublicacion" class="form-grid">
+                        <label>Nombre de la publicación
+                            <input type="text" id="nombrePublicacion" required placeholder="Ej. Promoción de verano">
+                        </label>
+                        <label>Red social
+                            <select id="redPublicacion" required>
+                                <option value="">Seleccionar</option>
+                                <option>Instagram</option>
+                                <option>TikTok</option>
+                                <option>Facebook</option>
+                            </select>
+                        </label>
+                        <label>Fecha
+                            <input type="date" id="fechaPublicacion" required>
+                        </label>
+                        <label>Hora
+                            <input type="time" id="horaPublicacion" required>
+                        </label>
+                        <button class="primary-button" type="submit">Guardar publicación</button>
+                    </form>
+                </div>
+
+                <div class="content-card">
+                    <h2>Publicaciones programadas</h2>
+                    <div class="table-container">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Publicación</th>
+                                    <th>Plataforma</th>
+                                    <th>Fecha</th>
+                                    <th>Hora</th>
+                                </tr>
+                            </thead>
+                            <tbody id="tablaPublicaciones"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CAMPAÑAS -->
+            <section id="campanas" class="page-section">
+                <div class="section-heading">
+                    <div>
+                        <small>PUBLICIDAD DIGITAL</small>
+                        <h1>Campañas Publicitarias</h1>
+                        <p>Crea y administra estrategias de promoción.</p>
+                    </div>
+                </div>
+
+                <div class="content-card">
+                    <h2>Nueva campaña</h2>
+                    <form id="formCampana" class="form-grid">
+                        <label>Nombre de la campaña
+                            <input type="text" id="nombreCampana" required placeholder="Ej. Lanzamiento de producto">
+                        </label>
+                        <label>Plataforma
+                            <select id="plataformaCampana" required>
+                                <option value="">Seleccionar</option>
+                                <option>Instagram</option>
+                                <option>TikTok</option>
+                                <option>Facebook</option>
+                            </select>
+                        </label>
+                        <label>Presupuesto ($)
+                            <input type="number" id="presupuestoCampana" min="1" step="0.01" required>
+                        </label>
+                        <label>Estado
+                            <select id="estadoCampana">
+                                <option>Activa</option>
+                                <option>Pendiente</option>
+                                <option>Finalizada</option>
+                            </select>
+                        </label>
+                        <button class="primary-button" type="submit">Registrar campaña</button>
+                    </form>
+                </div>
+
+                <div class="content-card">
+                    <h2>Campañas registradas</h2>
+                    <div class="table-container">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Campaña</th>
+                                    <th>Plataforma</th>
+                                    <th>Presupuesto</th>
+                                    <th>Estado</th>
+                                </tr>
+                            </thead>
+                            <tbody id="tablaCampanas"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ESTADÍSTICAS -->
+            <section id="estadisticas" class="page-section">
+                <div class="section-heading">
+                    <div>
+                        <small>ANÁLISIS DE MARKETING</small>
+                        <h1>Estadísticas</h1>
+                        <p>Consulta indicadores para evaluar tus estrategias.</p>
+                    </div>
+                </div>
+
+                <div class="stats-grid">
+                    <article class="stat-card">
+                        <span>Total de publicaciones</span>
+                        <strong id="estadisticaPublicaciones">0</strong>
+                    </article>
+                    <article class="stat-card">
+                        <span>Campañas registradas</span>
+                        <strong id="estadisticaCampanas">0</strong>
+                    </article>
+                    <article class="stat-card">
+                        <span>Clientes registrados</span>
+                        <strong id="estadisticaClientes">0</strong>
+                    </article>
+                </div>
+
+                <div class="content-card">
+                    <h2>Indicadores de rendimiento</h2>
+                    <div class="metric">
+                        <span>Alcance estimado</span>
+                        <strong>75%</strong>
+                        <div class="progress"><div style="width:75%"></div></div>
+                    </div>
+                    <div class="metric">
+                        <span>Interacción estimada</span>
+                        <strong>62%</strong>
+                        <div class="progress"><div style="width:62%"></div></div>
+                    </div>
+                    <p class="note">Estos indicadores son ilustrativos, no corresponden a mediciones reales de plataformas.</p>
+                </div>
+            </section>
+
+            <!-- CLIENTES -->
+            <section id="clientes" class="page-section">
+                <div class="section-heading">
+                    <div>
+                        <small>RELACIONES COMERCIALES</small>
+                        <h1>Gestión de Clientes</h1>
+                        <p>Registra y organiza las marcas administradas.</p>
+                    </div>
+                </div>
+
+                <div class="content-card">
+                    <h2>Registrar cliente</h2>
+                    <form id="formCliente" class="form-grid">
+                        <label>Nombre del cliente
+                            <input type="text" id="nombreCliente" required>
+                        </label>
+                        <label>Nombre de la marca
+                            <input type="text" id="marcaCliente" required>
+                        </label>
+                        <label>Correo electrónico
+                            <input type="email" id="correoCliente" required>
+                        </label>
+                        <label>Sector comercial
+                            <input type="text" id="sectorCliente" required placeholder="Ej. Moda, tecnología">
+                        </label>
+                        <button class="primary-button" type="submit">Registrar cliente</button>
+                    </form>
+                </div>
+
+                <div class="content-card">
+                    <h2>Clientes registrados</h2>
+                    <div class="table-container">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Cliente</th>
+                                    <th>Marca</th>
+                                    <th>Correo</th>
+                                    <th>Sector</th>
+                                </tr>
+                            </thead>
+                            <tbody id="tablaClientes"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <footer>
+                <p>© 2026 SocialBoost | Plataforma de Gestión de Marketing Digital</p>
+            </footer>
+
+        </main>
+    </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

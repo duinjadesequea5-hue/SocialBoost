@@ -1,0 +1,62 @@
+{
+  "clientes": [
+    {
+      "nombre": "María González",
+      "marca": "Moda Bella",
+      "correo": "maria@modabella.com",
+      "sector": "Moda y accesorios"
+    },
+    {
+      "nombre": "Carlos Pérez",
+      "marca": "TechStore",
+      "correo": "carlos@techstore.com",
+      "sector": "Tecnología"
+    },
+    {
+      "nombre": "Andrea López",
+      "marca": "Dulce Tentación",
+      "correo": "andrea@dulcetentacion.com",
+      "sector": "Alimentos"
+    }
+  ],
+  "campanas": [
+    {
+      "nombre": "Lanzamiento de colección",
+      "plataforma": "Instagram",
+      "presupuesto": 250,
+      "estado": "Activa"
+    },
+    {
+      "nombre": "Promoción de temporada",
+      "plataforma": "TikTok",
+      "presupuesto": 180,
+      "estado": "Activa"
+    },
+    {
+      "nombre": "Publicidad tecnológica",
+      "plataforma": "Facebook",
+      "presupuesto": 120,
+      "estado": "Pendiente"
+    }
+  ],
+  "publicaciones": [
+    {
+      "nombre": "Nueva colección de verano",
+      "red": "Instagram",
+      "fecha": "2026-11-25",
+      "hora": "10:00"
+    },
+    {
+      "nombre": "Video promocional de productos",
+      "red": "TikTok",
+      "fecha": "2026-11-26",
+      "hora": "15:30"
+    },
+    {
+      "nombre": "Oferta especial de temporada",
+      "red": "Facebook",
+      "fecha": "2026-11-27",
+      "hora": "12:00"
+    }
+  ]
+}
